@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /screenshots/
+
+Sitemap: https://arvtekearn.github.io/msca-pf-checker/sitemap.xml
